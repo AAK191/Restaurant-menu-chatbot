@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desi Specials - Menu & Ordering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <h1 class="logo">Desi Specials</h1>
+            <p class="tagline">Where Heritage Meets the Plate.</p>
+        </div>
+    </header>
+
+    <main class="menu-presentation">
+        <div class="container">
+
+            <h2 class="menu-title">Our Exquisite Menu</h2>
+
+            <p class="chat-prompt">For easy ordering, pricing, and time estimates, click the **Chat Icon** at the bottom right! 
+                
+            </p>
+            <br> 
+                <h3 class="ph">can also call here: +1 9109712760 </h3>
+        
+            <div class="menu-grid">
+                
+                <section class="menu-category" id="starters">
+                    <h3>🥗 Starters</h3>
+                    <ul>
+                        <li><span class="item-name">Samosas</span> <span class="item-desc">Crispy pastries filled with spiced potatoes and peas.</span></li>
+                        <li><span class="item-name">Pakoras</span> <span class="item-desc">Mixed vegetable fritters with mint chutney.</span></li>
+                        <li><span class="item-name">Chicken Tikka</span> <span class="item-desc">Marinated chicken pieces grilled in tandoor.</span></li>
+                        <li><span class="item-name">Paneer Tikka</span> <span class="item-desc">Grilled cottage cheese with bell peppers and onions.</span></li>
+                    </ul>
+                </section>
+
+                <section class="menu-category" id="main-courses">
+                    <h3>🍛 Main Courses</h3>
+                    <ul>
+                        <li><span class="item-name">Butter Chicken</span> <span class="item-desc">Tender chicken in rich tomato and cream sauce.</span></li>
+                        <li><span class="item-name">Chicken Biryani</span> <span class="item-desc">Fragrant basmati rice with spiced chicken.</span></li>
+                        <li><span class="item-name">Lamb Curry</span> <span class="item-desc">Slow-cooked lamb in aromatic spices.</span></li>
+                        <li><span class="item-name">Palak Paneer</span> <span class="item-desc">Cottage cheese in creamy spinach gravy.</span></li>
+                        <li><span class="item-name">Dal Makhani</span> <span class="item-desc">Rich black lentils in butter and cream.</span></li>
+                        <li><span class="item-name">Vegetable Korma</span> <span class="item-desc">Mixed vegetables in coconut curry sauce.</span></li>
+                    </ul>
+                </section>
+
+                <section class="menu-category" id="rice-breads">
+                    <h3>🍚 Rice & Breads</h3>
+                    <ul>
+                        <li><span class="item-name">Basmati Rice</span> <span class="item-desc">Steamed fragrant long-grain rice.</span></li>
+                        <li><span class="item-name">Naan</span> <span class="item-desc">Traditional tandoor-baked flatbread.</span></li>
+                        <li><span class="item-name">Garlic Naan</span> <span class="item-desc">Naan topped with fresh garlic and herbs.</span></li>
+                        <li><span class="item-name">Roti</span> <span class="item-desc">Whole wheat flatbread.</span></li>
+                    </ul>
+                </section>
+                
+                <section class="menu-category" id="desserts">
+                    <h3>🍮 Desserts</h3>
+                    <ul>
+                        <li><span class="item-name">Gulab Jamun</span> <span class="item-desc">Sweet milk dumplings in rose syrup.</span></li>
+                        <li><span class="item-name">Kheer</span> <span class="item-desc">Traditional rice pudding with cardamom.</span></li>
+                        <li><span class="item-name">Kulfi</span> <span class="item-desc">Indian ice cream with pistachios.</span></li>
+                    </ul>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <script type="text/javascript">
+      (function(d, t) {
+        var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
+        v.onload = function() {
+          window.voiceflow.chat.load({
+            verify: { projectID: '691707413a541a447bee89d0' }, // Your updated Project ID
+            url: 'https://general-runtime.voiceflow.com',
+            versionID: 'production',
+            voice: {
+              url: "https://runtime-api.voiceflow.com"
+            }
+          });
+        }
+        v.src = "https://cdn.voiceflow.com/widget-next/bundle.mjs"; v.type = "text/javascript"; s.parentNode.insertBefore(v, s);
+      })(document, 'script');
+    </script>
+
+</body>
+</html>

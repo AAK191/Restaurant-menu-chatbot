@@ -1,0 +1,183 @@
+/* --- Global Styles & Variables (Blue Palette) --- */
+:root {
+    --primary-blue: #1A3E5C; /* Deep Navy Blue - Main Brand Color */
+    --secondary-blue: #3A6EA5; /* Medium Royal Blue - Accents */
+    --light-blue: #87CEEB; /* Sky Blue - Subtle Highlights */
+    --text-dark: #1F2C3A; /* Very Dark Blue-Grey for Text */
+    --text-light: #F0F8FF; /* Alice Blue for light text */
+    --accent-gold: #FFD700; /* Gold - For subtle highlights and pop */
+    --background-subtle: #E0F2F7; /* Very light blue background */
+    --white: #FFFFFF;
+
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Roboto', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--background-subtle); /* Light blue background */
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* --- Header & Navigation --- */
+.navbar {
+    background: var(--primary-blue); /* Deep blue navbar */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    padding: 1.5rem 0;
+    color: var(--text-light); /* Light text for contrast */
+}
+
+.navbar .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 2.8rem; /* Slightly larger logo */
+    font-weight: 700;
+    color: var(--accent-gold); /* Gold logo for a touch of luxury */
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3); /* Subtle shadow for depth */
+}
+
+.tagline {
+    font-style: italic;
+    color: var(--light-blue); /* Lighter blue for tagline */
+    margin-top: 5px;
+    font-size: 1.1rem;
+}
+
+
+/* --- Menu Presentation --- */
+.menu-presentation {
+    padding: 40px 0 80px;
+    background: linear-gradient(to bottom, var(--background-subtle), var(--white)); /* Subtle gradient background */
+}
+
+.menu-title {
+    font-family: var(--font-heading);
+    font-size: 3.2rem; /* Larger menu title */
+    text-align: center;
+    color: var(--primary-blue); /* Primary blue for main title */
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+.chat-prompt {
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--secondary-blue); /* Secondary blue for chat prompt */
+    margin-bottom: 50px;
+    padding-bottom: 25px;
+    border-bottom: 2px solid var(--light-blue); /* Light blue border */
+    font-weight: 500;
+}
+
+.ph{
+    text-align: center;
+    font-size: 1.8rem;
+    color: var(--secondary-blue); /* Secondary blue for chat prompt */
+    margin-bottom: 50px;
+    padding-bottom: 25px;
+    border-bottom: 2px solid var(--light-blue); /* Light blue border */
+    font-weight: 1000000;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); /* Slightly wider min width */
+    gap: 35px; /* Increased gap */
+}
+
+.menu-category {
+    background: var(--white);
+    padding: 30px; /* More padding */
+    border-radius: 12px; /* More rounded corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); /* Stronger shadow */
+    border-top: 6px solid var(--secondary-blue); /* Secondary blue top border */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-category:hover {
+    transform: translateY(-5px); /* Lift on hover */
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.menu-category h3 {
+    font-family: var(--font-heading);
+    color: var(--primary-blue); /* Primary blue for category titles */
+    font-size: 2rem;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--light-blue); /* Lighter blue separator */
+}
+
+.menu-category ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu-category li {
+    padding: 12px 0; /* More padding for list items */
+    border-bottom: 1px dotted #E0EBF5; /* Subtle dotted border */
+}
+
+.menu-category li:last-child {
+    border-bottom: none;
+}
+
+.item-name {
+    font-weight: 700;
+    color: var(--text-dark); /* Dark text for item names */
+    display: block;
+    margin-bottom: 5px;
+    font-size: 1.15rem; /* Slightly larger item names */
+}
+
+.item-desc {
+    font-size: 1rem;
+    color: #5A7E9C; /* Softer blue-grey for descriptions */
+    font-style: italic;
+}
+
+/* --- Responsiveness --- */
+@media (max-width: 768px) {
+    .logo {
+        font-size: 2.2rem;
+    }
+    .tagline {
+        font-size: 1rem;
+    }
+    .menu-title {
+        font-size: 2.8rem;
+    }
+    .chat-prompt {
+        font-size: 1rem;
+    }
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+    .menu-category {
+        padding: 20px;
+    }
+    .menu-category h3 {
+        font-size: 1.6rem;
+    }
+}
